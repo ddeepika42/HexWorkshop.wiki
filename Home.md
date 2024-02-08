@@ -11,7 +11,7 @@
 -This is the target file 
 ![image](https://github.com/ddeepika42/HexWorkshop/assets/59677495/1cc325ea-bcfa-422c-a189-afe852e6b68b)
 
--This is the source file used to compare both the files 
+-This is the source file which is extracted from the memdump used to compare both the files 
 ![image](https://github.com/ddeepika42/HexWorkshop/assets/59677495/336b4f92-132a-4e97-8d4f-e5b03722363f)
 
 -Comparison
